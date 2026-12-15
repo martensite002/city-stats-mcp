@@ -1,1 +1,2 @@
 # city-stats-mcp
+hi
